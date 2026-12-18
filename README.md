@@ -2,7 +2,7 @@
 
 V.vyomasai, PRN 250200360, Section 1
 
-[Public GitHub repository](https://github.com/Pasupuleti-Mognesh/Mognesh_FDE_project)
+[Public GitHub repository](https://github.com/vyomasaivanka-dotcom/FDE-PROJECT.git)
 
 ## What to open
 
